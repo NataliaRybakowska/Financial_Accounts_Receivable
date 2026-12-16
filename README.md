@@ -62,7 +62,7 @@ The analysis identified inconsistencies in invoice payment references and differ
 These findings were treated as data quality issues requiring further investigation rather than automatically corrected.
 
 ## Power BI Dashboard
-
+![Power BI Dashboard](dashboard_preview.png)
 An interactive Power BI dashboard was developed to present the main findings.
 
 The dashboard includes:
